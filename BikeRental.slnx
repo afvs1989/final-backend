@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/BikeRental.Api/BikeRental.Api.csproj" />
+    <Project Path="src/BikeRental.Application/BikeRental.Application.csproj" />
+    <Project Path="src/BikeRental.Domain/BikeRental.Domain.csproj" />
+    <Project Path="src/BikeRental.Infrastructure/BikeRental.Infrastructure.csproj" />
+  </Folder>
+</Solution>

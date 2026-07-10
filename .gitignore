@@ -1,0 +1,61 @@
+# Archivos de compilación de .NET
+bin/
+obj/
+out/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+build/
+bld/
+[Bb]in/
+[Oo]bj/
+
+# Resultados de publicación
+publish/
+*.publishsettings
+PublishScripts/
+
+# Restauración de paquetes NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+!packages/build/
+project.lock.json
+project.assets.json
+*.nuget.props
+*.nuget.targets
+
+# Rider / Visual Studio / VS Code
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# Archivos de logs y temporales
+*.log
+*.tmp
+*.cache
+
+# Variables de entorno / secretos (no versionar credenciales)
+appsettings.*.local.json
+secrets.json
+*.env
+.env
+
+# Cobertura de pruebas
+[Tt]est[Rr]esult*/
+coverage/
+*.coverage
+*.coveragexml
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
